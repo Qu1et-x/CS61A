@@ -1,0 +1,22 @@
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OK 测试系统缓存/状态文件
+.ok_consent
+.ok_context
+.ok_disabled
+.ok_history
+.ok_storage
+
+# OK 客户端可执行文件
+ok
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# VS Code /
+.vscode/
